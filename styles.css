@@ -166,27 +166,42 @@
   }
 
   /* SKILLS */
-  .skills-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
-    gap:24px;
-  }
-  .skill-group h4{
-    font-size:13px;
-    font-family:'IBM Plex Mono', monospace;
-    color:var(--blue);
-    margin-bottom:10px;
-    text-transform:uppercase;
-    letter-spacing:.05em;
-  }
-  .skill-group ul{ list-style:none; }
-  .skill-group li{
-    color:var(--text);
-    font-size:14.5px;
-    padding:4px 0;
-    border-bottom:1px dashed var(--border);
-  }
-  .skill-group li:last-child{ border-bottom:none; }
+ .skills-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.skill{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    background: #1f3253;
+    border: 1px solid #2a2a2a;
+
+    border-radius: 12px;
+
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: .3s;
+    cursor: pointer;
+}
+
+.skill:hover{
+    transform: translateY(-4px);
+    border-color: #4f46e5;
+    box-shadow: 0 0 15px rgba(57, 127, 212, 0.3);
+}
+
+.skill i{
+    font-size: 18px;
+}
 
   /* CONTACT */
   .contact-box{
